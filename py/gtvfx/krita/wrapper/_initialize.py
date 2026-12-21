@@ -1,4 +1,4 @@
-﻿"""Krita wrapper initialization module.
+"""Krita wrapper initialization module.
 
 This module provides functions for setting up the Krita environment, managing
 plugins, and configuring Python paths before launching Krita. It handles:
@@ -28,7 +28,7 @@ from pathlib import Path
 
 import envoy as envoy
 
-from gt.pycore import robocopy, rmdir, getTimecodeVersion
+from gtvfx.pycore import robocopy, rmdir, getTimecodeVersion
 
 log = logging.getLogger(__name__)
 
