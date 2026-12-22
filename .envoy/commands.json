@@ -3,13 +3,13 @@
         "environment": [
             "python"
         ],
-        "alias": ["python", "-m", "gt.krita.wrapper"]
+        "alias": ["python", "-m", "gtvfx.krita.wrapper"]
     },
     "krita_app": {
         "environment": [
             "python",
             "krita_env.json"
         ],
-        "alias": ["python", "-m", "gt.krita.wrapper.app"]
+        "alias": ["python", "-m", "gtvfx.krita.wrapper"]
     }
 }
