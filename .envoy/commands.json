@@ -10,6 +10,6 @@
             "python",
             "krita_env.json"
         ],
-        "alias": ["python", "-m", "gtvfx.krita.wrapper.app"]
+        "alias": ["python", "-m", "gtvfx.krita.wrapper"]
     }
 }
